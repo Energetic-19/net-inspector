@@ -12,7 +12,7 @@ An interactive Python CLI and network triage toolkit built for **ISP Support Tec
 ![Hop-by-Hop Path Trace](docs/path-trace.png)
 *Hop-by-hop network path trace (`traceroute` / `tracepath`) pinpointing router and ISP transit latency.*
 
-![TCP Service & Port Reachability](docs/ports-and-wan.png)
+![TCP Service & Port Reachability](docs/dns-and-ports.png)
 *TCP 3-way handshake port reachability scanner identifying open vs. filtered/timed-out service ports.*
 
 ---
